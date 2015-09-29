@@ -1,0 +1,25 @@
+java.util.scanner class
+The java scanner class is a simple text scanner which can parse primitive types and strings using regular expressions.
+1. A scanner breaks its input into a tokens using delimiters pattern,which by default matches white spaces.
+2. A scanner operate may block waiting for input.
+3.A  scanner is not safe for multithreaded use without external synchronization.
+CLASS METHODS
+
+1.Void close()
+2. pattern delimiters
+3.string find Inline (pattern pattern)
+4.string find Inline (string pattern)
+5.Boolean has NEXT BIG DECIMAL()
+6.Boolean has next byte byte()
+7.Boolean has next double()
+8.Boolean has next float()
+9.Boolean has next Int()
+10.Boolean has next long()
+
+OTHER CLASS METHODS
+Java lang
+java.io
+java.math
+java.awt
+java.sql
+java.applet
