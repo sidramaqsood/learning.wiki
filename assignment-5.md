@@ -1,53 +1,50 @@
 	Methods with Description
-1.	
-char charAt(int index)
+	
+1.char charAt(int index)
 
 Returns the character at the specified index.
 
-2.	
-int compareTo(Object o)
+	
+2.int compareTo(Object o)
 
 Compares this String to another Object.
 
-3.	
-int compareTo(String anotherString)
+	
+3.int compareTo(String anotherString)
 
 Compares two strings lexicographically.
 
-4.	
-int compareToIgnoreCase(String str)
+	
+4.int compareToIgnoreCase(String str)
 
 Compares two strings lexicographically, ignoring case differences.
 
-5.	
-String concat(String str)
+	
+5.String concat(String str)
 
 Concatenates the specified string to the end of this string.
-
-6.	
-boolean contentEquals(StringBuffer sb)
+	
+6.boolean contentEquals(StringBuffer sb)
 
 Returns true if and only if this String represents the same sequence of characters as the specified StringBuffer.
 
-7.	
-static String copyValueOf(char[] data)
+	
+7.static String copyValueOf(char[] data)
 
 Returns a String that represents the character sequence in the array specified.
-
-8.	
-static String copyValueOf(char[] data, int offset, int count)
+	
+8.static String copyValueOf(char[] data, int offset, int count)
 
 Returns a String that represents the character sequence in the array specified.
-
-9.	
-boolean endsWith(String suffix)
+	
+9.boolean endsWith(String suffix)
 
 Tests if this string ends with the specified suffix.
 
-10.	
-boolean equals(Object anObject)
+	
+ 10.boolean equals(Object anObject)
 
-Compares this string to the
+Compares this string to the object.
 # MUTABLE & IMMUTABLE OBJECTS?
 ANS..An immutable object is a kind of object whose state cannot be modifier after it is created.
      in java,object are referd by refrenced is known as immutable object.
